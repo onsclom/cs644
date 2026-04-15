@@ -1,0 +1,14 @@
+1. functions will often wrap syscalls? syscalls are operating system specific and happen at the assembly level?
+
+2. 0 vs -1. -1 is error, 0 is end of file
+
+3. (O_APPEND | O_WRONLY)
+
+4. TODO: write program
+
+5. TODO: write program
+
+6. read() could read data that includes nulls!
+
+7. no, because the write might not have flushed? im too lazy to find the man pages lol
+  - oh im wrong, so that read must flush it?

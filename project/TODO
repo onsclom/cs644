@@ -1,0 +1,3 @@
+- validate "kv.db" files and give helpful error messages
+- refactor to use s8's instead of null terminated strings
+- remove dependence on tricky `fscanf` format strings
